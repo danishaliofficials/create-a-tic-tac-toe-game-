@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: pink;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2vmin;
+}
+.container {
+  /* height: 70%; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.game {
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+}
+.box {
+  height: 18vmin;
+  width: 18vmin;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 10vmin;
+  border-radius: 1vmin;
+  box-shadow: 0 0 1vmin rgba(0, 0, 0, 0.7);
+  font-size: 10vmin;
+  color: red;
+}
+.box:hover {
+  cursor: pointer;
+  background: #f2f2f2;
+  box-shadow: 0 0 2vmin rgba(0, 0, 0, 0.7);
+}
+.box.o {
+  color: red;
+}
+.box.x {
+  color: blue;
+}
+#reset{
+  margin-top: 4vmin;
+  padding: 1vmin 2vmin;
+  border-radius: 1vmin;
+  border: none;
+  background: #59a394;
+  color: white;
+  font-size: 3vmin;
+  cursor: pointer;
+  box-shadow: 0 0 1vmin rgba(0, 0, 0, 0.7);
+}
+#reset:hover {
+  box-shadow: 0 0 2vmin rgba(0, 0, 0, 0.7);
+}
+.newbtn{
+    padding: 1vmin 2vmin;
+  border-radius: 1vmin;
+  border: none;
+  background: #59a394;
+  color: white;
+  font-size: 3vmin;
+  cursor: pointer;
+  box-shadow: 0 0 1vmin rgba(0, 0, 0, 0.7);
+}
+.msg{
+    font-size: 8vmin;
+    color: #fff;
+}
+.msgcontainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2vmin;
+  height: 40vmin;
+}
+.hide{
+  display: none;
+}
